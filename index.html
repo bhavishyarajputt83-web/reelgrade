@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReelGrade — Free Reel Analytics Grade Calculator | मुफ़्त Reel Grade Calculator</title>
+<meta name="description" content="Free open-source grade calculator for Instagram Reels and short videos. Like rate, share rate, skip rate, watch time — transparent formulas, Hindi + English, no sign-up, no tracking.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🎬 ReelGrade</h1>
+  <p class="tagline">Apni Reel ka sachha grade jaano — free, transparent, no sign-up.<br>
+  Know your Reel's real grade — every formula is open source.</p>
+</header>
+
+<main>
+  <form id="grade-form">
+    <label>Views * <input name="views" type="number" min="1" required placeholder="e.g. 101804"></label>
+    <label>Likes <input name="likes" type="number" min="0" placeholder="e.g. 5583"></label>
+    <label>Comments <input name="comments" type="number" min="0"></label>
+    <label>Shares <input name="shares" type="number" min="0"></label>
+    <label>Saves <input name="saves" type="number" min="0"></label>
+    <label>Reposts <input name="reposts" type="number" min="0"></label>
+    <label>New follows from this Reel <input name="follows" type="number" min="0"></label>
+    <label>Average watch time (seconds) <input name="avgWatchTime" type="number" min="0" step="0.1"></label>
+    <label>Video duration (seconds) <input name="duration" type="number" min="0" step="0.1"></label>
+    <label>Skip rate — first 3 seconds (%) <input name="skipRate" type="number" min="0" max="100" step="0.1"></label>
+    <label>Non-follower views (%) <input name="nonFollowerShare" type="number" min="0" max="100" step="0.1"></label>
+    <button type="submit">Grade nikalo / Calculate grade</button>
+    <button type="button" id="example">Example bharo / Load example</button>
+  </form>
+
+  <section id="result" aria-live="polite"></section>
+
+  <section class="how">
+    <h2>Grade kaise banta hai? / How the grade works</h2>
+    <p>Har metric ko ek transparent benchmark se compare karke 0–100 sub-score milta hai,
+    phir weighted average se final grade banta hai. Koi hidden formula nahi —
+    poori detail <a href="docs/FORMULAS.md">docs/FORMULAS.md</a> me hai, aur code
+    <a href="src/reelgrade.js">src/reelgrade.js</a> me khula hai.</p>
+    <ul>
+      <li>Like rate 7%+ = strong</li>
+      <li>Skip rate 25% se neeche = achha hook, 45%+ = danger</li>
+      <li>Share rate 0.3%+ = achha, 1%+ = bahut strong</li>
+      <li>Non-followers 95% ke paas = platform naye logo ko dikha raha hai</li>
+    </ul>
+    <p class="note">Ye benchmarks heuristics hain, platform ki guarantee nahi.
+    Tumhara data browser se bahar nahi jaata — sab calculation yahi, tumhare phone/PC par hoti hai.</p>
+  </section>
+</main>
+
+<footer>
+  <p>ReelGrade is free and open source (MIT). Made by
+  <a href="https://github.com/bhavishyarajputt83-web">Bhavishya Rajput</a>,
+  creator of SHERA_KA_SYSTEM. Contributions welcome — see CONTRIBUTING.md.</p>
+</footer>
+
+<script src="src/reelgrade.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ReelGrade banner">
+  <rect width="1200" height="300" fill="#14100a"/>
+  <rect x="0" y="288" width="1200" height="12" fill="#b8860b"/>
+  <text x="600" y="140" font-family="system-ui, sans-serif" font-size="84" font-weight="800" fill="#f5c542" text-anchor="middle">🎬 ReelGrade</text>
+  <text x="600" y="205" font-family="system-ui, sans-serif" font-size="34" fill="#ffffff" text-anchor="middle">Free, transparent Reel analytics grading — Hindi + English</text>
+  <text x="600" y="255" font-family="system-ui, sans-serif" font-size="26" fill="#cccccc" text-anchor="middle">No sign-up · No tracking · Open source (MIT)</text>
+</svg>
